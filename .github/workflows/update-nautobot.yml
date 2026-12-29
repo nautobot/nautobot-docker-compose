@@ -35,7 +35,7 @@ jobs:
 
       - name: "Update pyproject.toml with latest Nautobot from PyPI"
         id: "update"
-        run: "poetry run invoke update-nautobot-deps --output='$GITHUB_OUTPUT'"
+        run: "poetry run invoke update-nautobot-deps --output=\"$GITHUB_OUTPUT\""
 
       - name: "Update poetry.lock"
         run: "poetry lock"
